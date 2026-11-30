@@ -126,4 +126,3 @@ flutter build apk --release
 ## Download APK here
 
 https://github.com/syedroshanriyan/Remindly/releases/latest/download/remindly-release.apk
-```
