@@ -123,3 +123,7 @@ flutter build appbundle --release
 ```powershell
 flutter build apk --release
 ```
+## Download APK here
+```powershell
+https://github.com/syedroshanriyan/Remindly/releases/latest/download/remindly-release.apk
+```
